@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+env/
+.env
+
+# Python compilation files
+__pycache__/
+*.pyc
+
+# Local uploads
+uploads/
+test_resume.pdf

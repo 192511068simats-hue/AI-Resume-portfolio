@@ -1,0 +1,8 @@
+flask
+flask-cors
+pymongo
+werkzeug
+pdfplumber
+PyPDF2
+python-dotenv
+certifi

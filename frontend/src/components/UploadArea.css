@@ -1,0 +1,88 @@
+.upload-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  animation: fadeIn 1.2s ease-out;
+}
+
+.upload-box {
+  width: 100%;
+  max-width: 600px;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border: 2px dashed rgba(79, 172, 254, 0.4);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.upload-box:hover, .upload-box.drag-over {
+  border-color: var(--accent-blue);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 15px 35px rgba(79, 172, 254, 0.2);
+  transform: translateY(-5px) scale(1.02);
+}
+
+.upload-icon-container {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(79, 172, 254, 0.1), rgba(161, 140, 209, 0.1));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  color: var(--accent-blue);
+  transition: all 0.5s ease;
+}
+
+.upload-box:hover .upload-icon-container {
+  transform: translateY(-10px);
+  background: linear-gradient(135deg, rgba(79, 172, 254, 0.2), rgba(161, 140, 209, 0.2));
+  color: var(--accent-purple);
+}
+
+.upload-icon {
+  width: 32px;
+  height: 32px;
+}
+
+ .upload-text h3 {
+  font-size: 1.5rem;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.upload-text p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.file-info {
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.file-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+  margin-bottom: 5px;
+}
+
+.file-size {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.upload-btn {
+  margin-top: 30px;
+  font-size: 1.2rem;
+  padding: 16px 40px;
+  animation: fadeIn 0.5s ease;
+}
